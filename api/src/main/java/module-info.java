@@ -21,7 +21,6 @@ module net.thenextlvl.protect {
     requires net.kyori.adventure.api;
     requires net.kyori.adventure.key;
     requires net.thenextlvl.nbt;
-    requires org.bukkit;
 
     requires static org.jetbrains.annotations;
     requires static org.jspecify;

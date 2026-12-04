@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://modrinth.com/project/YNoH2pBx"><img src="https://img.shields.io/modrinth/v/YNoH2pBx?label=version&logo=modrinth&color=00AF5C" alt="Latest version"></a>
+  <a href="https://github.com/LeoGoettlinger/protect-2/releases/latest"><img src="https://img.shields.io/github/v/release/LeoGoettlinger/protect-2?label=version&logo=github" alt="Latest version"></a>
   <a href="https://modrinth.com/project/YNoH2pBx"><img src="https://img.shields.io/modrinth/dt/YNoH2pBx?logo=modrinth&color=00AF5C" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/minecraft-1.21.4%20%E2%80%93%2026.3-62B47A" alt="Minecraft 1.21.4 – 26.3">
   <img src="https://img.shields.io/badge/folia-supported-blue" alt="Folia supported">
@@ -64,7 +64,8 @@ hook into everything through a clean service API.
 
 ## Installation
 
-1. Download the latest version from [Modrinth](https://modrinth.com/project/YNoH2pBx).<br>
+1. Download the `protect-…jar` file from the
+   [latest GitHub release](https://github.com/LeoGoettlinger/protect-2/releases/latest).<br>
    Development builds are available as the `protect` artifact of each
    [GitHub Actions run](https://github.com/LeoGoettlinger/protect-2/actions/workflows/build.yml).
 2. Put the JAR – together with **FastAsyncWorldEdit** – into your server's `plugins` folder.
@@ -223,6 +224,11 @@ dependencies {
     compileOnly("net.thenextlvl:protect:3.4.1")
 }
 ```
+
+> [!NOTE]
+> `3.4.1` is the latest API version published by the original project. The API of this fork (3.5.0, Minecraft
+> 26.3) is not published to a Maven repository yet – its classes are the same, apart from the updated
+> `module-info.java`.
 
 Add Protect as a dependency in your `paper-plugin.yml` (or `plugin.yml`) and get the services from Bukkit's
 `ServicesManager`:
